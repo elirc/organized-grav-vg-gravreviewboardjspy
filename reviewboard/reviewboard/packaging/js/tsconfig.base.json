@@ -1,0 +1,13 @@
+{
+    "extends": "@beanbag/js-buildkit/tsconfig.json",
+    "compilerOptions": {
+        "allowJs": true,
+        "declaration": false,
+        "moduleSuffixes": [
+            ".es6",
+            ""
+        ],
+        "noEmit": true,
+        "strict": false
+    }
+}
